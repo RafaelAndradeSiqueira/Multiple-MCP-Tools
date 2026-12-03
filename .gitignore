@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+outputs/
+storage/
+
+.env
+*.log
+.DS_Store
+
+.langgraph_api
+
+reports/*
+!reports/.gitkeep
